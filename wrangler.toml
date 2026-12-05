@@ -1,0 +1,14 @@
+name = "imy-forgejo-lecp-home"
+main = "src/index.js"
+compatibility_date = "2026-12-05"
+workers_dev = false
+
+# Adjust these only if your Forgejo hostname or Cloudflare zone differs.
+routes = [
+  { pattern = "git.imy.com.ly/*", zone_name = "imy.com.ly" }
+]
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+run_worker_first = true

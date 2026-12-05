@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#000000">
+    <meta name="description" content="IMY's Git - self-hosted forgejo.">
+
+    <title>IMY's Git</title>
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700&family=Tinos:ital@0;1&display=swap"
+      rel="stylesheet"
+      >
+
+    <link rel="stylesheet" href="lecp-css/lecp.css">
+    <link rel="stylesheet" href="home.css">
+  </head>
+
+  <body>
+    <a class="lecp-skip-link" href="#main">Skip to content</a>
+
+    <div class="lecp-shell">
+      <header class="home-topbar">
+        <a class="home-brand" href="/" aria-label="IMY Git home">
+          <span class="home-mark" aria-hidden="true">&lt;/&gt;</span>
+          <span class="home-brand-name">IMY's Git</span>
+        </a>
+
+        <a class="lecp-btn lecp-btn--ghost lecp-btn--sm" href="/user/login">
+          Sign in <span aria-hidden="true">↗</span>
+        </a>
+      </header>
+
+      <main id="main" class="lecp-container home-main">
+        <section class="home-hero" aria-labelledby="hero-title">
+          <div class="home-hero-copy">
+            <h1 id="hero-title">
+              Home to my projects<span class="home-accent"> and my friends'</span>
+            </h1>
+
+            <div class="home-actions">
+              <a class="lecp-btn lecp-btn--primary" href="/explore/repos">
+                Explore the forge <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="home-hero-side" aria-label="Git command example">
+            <div class="home-terminal">
+              <div class="home-terminal-bar">
+                <span class="home-terminal-dot" aria-hidden="true"></span>
+                <span class="home-terminal-dot" aria-hidden="true"></span>
+                <span class="home-terminal-dot" aria-hidden="true"></span>
+                <span class="home-terminal-label">terminal</span>
+              </div>
+
+              <pre><code><span class="home-terminal-muted">$</span> git clone https://git.imy.com.ly/owner/project.git
+<span class="home-terminal-muted">$</span> cd project<span class="home-terminal-cursor" aria-hidden="true">▌</span></code></pre>
+            </div>
+          </div>
+        </section>
+
+        <nav class="home-discover" aria-label="Primary">
+          <div class="lecp-grid home-link-grid">
+            <a
+              class="lecp-tile lecp-tile--m lecp-col-6 home-link-tile"
+              href="/explore/repos"
+              >
+              <span class="home-tile-index lecp-meta">01</span>
+              <span class="lecp-tile-label">Repositories</span>
+              <span class="lecp-body">
+                Browse public source code and discover projects.
+              </span>
+              <span class="lecp-tile-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a
+              class="lecp-tile lecp-tile--m lecp-col-6 home-link-tile"
+              href="/explore/organizations"
+              >
+              <span class="home-tile-index lecp-meta">02</span>
+              <span class="lecp-tile-label">Organizations</span>
+              <span class="lecp-body">
+                Find teams and the projects they work on.
+              </span>
+              <span class="lecp-tile-arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </nav>
+      </main>
+    </div>
+  </body>
+</html>

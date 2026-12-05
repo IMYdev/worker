@@ -1,0 +1,231 @@
+/* LECP-CSS ships a rail-based .lecp-shell grid. This page has no rail,
+   so collapse the shell to a single column before the homepage styles. */
+.lecp-shell {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* ==========================================================================
+   IMY Git homepage
+   ========================================================================== */
+
+.home-brand {
+  display: flex;
+  align-items: center;
+  gap: var(--lecp-space-3);
+  width: fit-content;
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+
+.home-mark {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  background: var(--lecp-accent);
+  color: var(--lecp-on-accent);
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.home-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--lecp-space-5);
+  min-height: 64px;
+  padding: 0 max(var(--lecp-margin), calc((100% - var(--lecp-container-max)) / 2 + var(--lecp-margin)));
+  border-bottom: 1px solid var(--lecp-line);
+}
+
+.home-main {
+  flex: 1;
+  padding-top: var(--lecp-space-7);
+  padding-bottom: var(--lecp-space-7);
+}
+
+.home-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(260px, 0.8fr);
+  align-items: center;
+  gap: var(--lecp-space-7);
+  min-height: 330px;
+  padding: clamp(24px, 5vw, 56px);
+  background: var(--lecp-surface);
+  border: 1px solid var(--lecp-line);
+}
+
+.home-hero-copy {
+  min-width: 0;
+}
+
+.home-hero-copy .lecp-eyebrow {
+  margin-bottom: var(--lecp-space-4);
+  letter-spacing: 0.08em;
+}
+
+.home-hero h1 {
+  max-width: 760px;
+  font-size: clamp(2.75rem, 5.3vw, 4rem);
+  font-weight: 300;
+  line-height: var(--lecp-line-height-tight);
+  letter-spacing: -0.02em;
+}
+
+.home-accent {
+  color: var(--lecp-accent-soft);
+}
+
+.home-lead {
+  max-width: 54ch;
+  margin-top: var(--lecp-space-4);
+  color: var(--lecp-text-secondary);
+  font-size: 1.05rem;
+}
+
+.home-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--lecp-space-3);
+  margin-top: var(--lecp-space-5);
+}
+
+.home-hero-side {
+  min-width: 0;
+}
+
+.home-terminal {
+  overflow: hidden;
+  border: 1px solid #414141;
+  background: #101010;
+  box-shadow: var(--lecp-elevation-1);
+}
+
+.home-terminal-bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 0 var(--lecp-space-3);
+  border-bottom: 1px solid #333;
+  background: #1e1e1e;
+}
+
+.home-terminal-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #686868;
+}
+
+.home-terminal-label {
+  margin-left: auto;
+  color: #969696;
+  font-family: var(--lecp-font-secondary);
+  font-size: 0.8rem;
+  text-transform: lowercase;
+}
+
+.home-terminal pre {
+  overflow-x: auto;
+  padding: var(--lecp-space-4);
+  color: #e5e5e5;
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: 0.8rem;
+  line-height: 1.8;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.home-terminal-muted {
+  color: var(--lecp-accent-soft);
+}
+
+.home-terminal-cursor {
+  color: var(--lecp-accent);
+}
+
+.home-terminal-note {
+  margin-top: var(--lecp-space-2);
+  text-align: right;
+}
+
+.home-discover {
+  margin-top: var(--lecp-space-7);
+}
+
+.home-link-grid {
+  row-gap: var(--lecp-space-3);
+}
+
+.home-link-tile {
+  min-height: 184px;
+  text-decoration: none;
+}
+
+.home-tile-index {
+  font-family: var(--lecp-font-secondary);
+  letter-spacing: 0.04em;
+}
+
+@media (max-width: 900px) {
+  .home-hero {
+    grid-template-columns: 1fr;
+    gap: var(--lecp-space-5);
+  }
+
+  .home-hero-side {
+    max-width: 440px;
+  }
+}
+
+@media (max-width: 719px) {
+  .home-topbar {
+    min-height: 56px;
+    padding: var(--lecp-space-3) clamp(12px, 4vw, var(--lecp-margin-compact));
+  }
+
+  .home-main {
+    padding-top: var(--lecp-space-5);
+  }
+
+  .home-hero {
+    min-height: auto;
+    gap: var(--lecp-space-5);
+    padding: var(--lecp-space-5);
+  }
+
+  .home-hero h1 {
+    font-size: clamp(2.45rem, 11vw, 3.3rem);
+  }
+
+  .home-lead {
+    font-size: 0.95rem;
+  }
+
+  .home-actions {
+    align-items: stretch;
+  }
+
+  .home-actions .lecp-btn {
+    flex: 1 1 auto;
+  }
+
+  .home-discover {
+    margin-top: var(--lecp-space-6);
+  }
+
+  .home-link-tile {
+    min-height: 145px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-terminal-cursor {
+    visibility: hidden;
+  }
+}

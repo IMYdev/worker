@@ -1,0 +1,5 @@
+# Never publish the submodule's git metadata or its demo/docs.
+lecp-css/.git
+lecp-css/index.html
+lecp-css/README.md
+lecp-css/LICENSE
